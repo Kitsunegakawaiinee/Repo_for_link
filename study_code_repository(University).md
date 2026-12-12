@@ -1,6 +1,4 @@
-Problem and slides
-
-https://elearning.cmu.ac.th/course/view.php?id=9955
+# computer programing HW
 
 
 Lab 6
